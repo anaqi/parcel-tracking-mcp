@@ -1,0 +1,24 @@
+{
+  "name": "parcel-tracking-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that tracks parcels directly on carrier websites (Canada Post, UPS, FedEx, Purolator, DHL, Intelcom, UniUni and more)",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "bin": { "parcel-tracking-mcp": "build/index.js" },
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "smoke": "node build/smoke.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "rebrowser-puppeteer-core": "^25.16.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
