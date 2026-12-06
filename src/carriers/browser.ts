@@ -6,7 +6,7 @@ import type { Carrier, TrackEvent, TrackResult } from '../types.js'
 import { classify, clean, event, genericEvents, iso, parseJson, result } from '../util.js'
 
 const enc = encodeURIComponent
-const NOT_FOUND_TEXT = /not found|no (results|information|record|item)|invalid|unable to (find|locate)|could not be found|cannot find|does not exist|check the number|didn.?t find/i
+const NOT_FOUND_TEXT = /not found|no (results|information|record|item)|invalid|unable to (find|locate)|could not be found|cannot find|does not exist|check the number|didn.?t find|can.?t (find|locate)/i
 
 /** Run a capture; if the page clearly says "not found", return a not-found result instead of an error. */
 async function tryCapture(c: Carrier, n: string, run: () => Promise<TrackResult>): Promise<TrackResult> {
